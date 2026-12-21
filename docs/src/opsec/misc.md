@@ -14,3 +14,4 @@
 ## Personal Datas
 
 - [Big-Ass-Data-Broker-Opt-Out-List](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List)
+- [f*ck data brokers](https://databrokers.dev/) - Free, open-source local tool for generating and tracking data-broker deletion and opt-out requests across its supported jurisdictions.
