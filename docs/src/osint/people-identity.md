@@ -6,6 +6,7 @@
 - [roso.info](https://roso.info/) - OSINT online tools.
 - [osint.rocks](https://osint.rocks) - Aggregator of multiple OSINT tools.
 - [Epieos](https://epieos.com/) - Advanced email lookup and OSINT analysis.
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data. <Badge type="tip" text="Freemium"/>
 - [thatsthem.com](https://thatsthem.com/) - Saerch engine via various resources in our possession.
 - [IntelTechniques People Search](https://inteltechniques.com/osint/) - Michael Bazzell's curated OSINT tools.
 - [Mosint](https://github.com/alpkeskin/mosint) - CLI framework that aggregates multiple OSINT tools and results.
