@@ -5,6 +5,8 @@
 - [FHMY](https://fmhy.net) - The largest collection of free stuff on the internet **(Very complete)**.
 - [Welib](https://welib.org/) - Ebook Library.
 - [Anna’s Archive](https://annas-archive.gl/) - The largest truly open library in human history.
+- [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org/) - Tracking public availability status for shadow library services.
+- [arXiv](https://arxiv.org/) - open-access archive for more than 3.2 million scholarly articles (physics, mathematics, computer science ans very much more).
 
 ### 👾 CyberSecurity
 
