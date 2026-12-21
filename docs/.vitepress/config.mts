@@ -1,7 +1,7 @@
 import { fileURLToPath, URL } from "node:url";
 import { defineConfig } from "vitepress";
 import { generateSidebar } from "vitepress-sidebar";
-import { restoreScript } from "./theme/themes.js";
+import { restoreScript } from "./theme/themes.mjs";
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
