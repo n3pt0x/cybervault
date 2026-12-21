@@ -1,6 +1,6 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
-import { data } from "../../vault.data.js";
+import { data } from "../../vault.data.mjs";
 import { domains } from "./domains.js";
 
 const queries = ["shodan", "offensive security", "opsec", "osint", "google dorks", "learning"];

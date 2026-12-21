@@ -1,5 +1,5 @@
 <script setup>
-import { data } from "../../vault.data.js";
+import { data } from "../../vault.data.mjs";
 import { domains } from "./domains.js";
 import DomainCard from "./DomainCard.vue";
 </script>

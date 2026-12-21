@@ -1,5 +1,5 @@
 <script setup>
-import { themes, useColorTheme } from "../themes.js";
+import { themes, useColorTheme } from "../themes.mjs";
 
 defineProps({
   screen: { type: Boolean, default: false },
